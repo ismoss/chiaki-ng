@@ -59,7 +59,7 @@ jobs:
           version: "6.12.*"
           host: 'windows'
           target: 'desktop'
-          modules: 'qtwebengine qtpositioning qtwebchannel qtwebsockets qtserialport'
+          modules: 'qttools qtwebengine qtpositioning qtwebchannel qtwebsockets qtserialport'
 
       - name: Install pip dependencies
         run: |
