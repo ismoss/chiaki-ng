@@ -384,7 +384,22 @@ Reason: %1</translation>
         <translation>(Note: If you select no now and want to do this later, go to the Config section of the settings.)</translation>
     </message>
     <message>
-        <location line="+245"/>
+        <location line="+83"/>
+        <source>Create Steam Shortcut</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <source>Refresh PSN Hosts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+21"/>
+        <source>Add Manual Host</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+119"/>
         <source>Address: %1</source>
         <translation>Address: %1</translation>
     </message>
@@ -3168,7 +3183,22 @@ This enables:
         <translation>Packet Loss Reported Max:</translation>
     </message>
     <message>
-        <location line="+1133"/>
+        <location line="+426"/>
+        <source>Reset All Keys</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+334"/>
+        <source>Change Controller Mapping</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Reset Controller Mapping</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+365"/>
         <source>Port Guess Count:</source>
         <translation>Port Guess Count:</translation>
     </message>

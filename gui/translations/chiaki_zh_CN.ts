@@ -384,7 +384,22 @@ Reason: %1</source>
         <translation>（注意：如果现在选择否且之后想要执行此操作，请前往设置的“配置”部分。）</translation>
     </message>
     <message>
-        <location line="+245"/>
+        <location line="+83"/>
+        <source>Create Steam Shortcut</source>
+        <translation>创建 Steam 快捷方式</translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <source>Refresh PSN Hosts</source>
+        <translation>刷新 PSN 主机</translation>
+    </message>
+    <message>
+        <location line="+21"/>
+        <source>Add Manual Host</source>
+        <translation>添加手动主机</translation>
+    </message>
+    <message>
+        <location line="+119"/>
         <source>Address: %1</source>
         <translation>地址：%1</translation>
     </message>
@@ -3168,7 +3183,22 @@ This enables:
         <translation>数据包丢失上报最大值：</translation>
     </message>
     <message>
-        <location line="+1133"/>
+        <location line="+426"/>
+        <source>Reset All Keys</source>
+        <translation>重置所有按键</translation>
+    </message>
+    <message>
+        <location line="+334"/>
+        <source>Change Controller Mapping</source>
+        <translation>更改手柄映射</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Reset Controller Mapping</source>
+        <translation>重置手柄映射</translation>
+    </message>
+    <message>
+        <location line="+365"/>
         <source>Port Guess Count:</source>
         <translation>端口猜测次数：</translation>
     </message>
