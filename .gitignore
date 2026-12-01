@@ -15,10 +15,12 @@ appdir
 /ffmpeg*
 /Chiaki
 /SDL2-*
+/SDL3-*
 /opus*
 /ffmpeg*
 /libplacebo*
 /sdl2-*
+/hidapi*
 /protoc*
 /openssl*
 scripts/chiaki-ng.iss
